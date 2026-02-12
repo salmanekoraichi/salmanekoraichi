@@ -1,6 +1,6 @@
 # 👋 Hey there, I'm **Salmane Koraichi**! 🚀
 
-### 👨‍💻 Software Engineering Student | AI & MLOps Enthusiast | Full Stack Developer
+### 👨‍💻 Software Engineering AI & MLOps 
 
 Welcome to my digital hub! I am a Software Engineering student based in **France**, passionate about bridging the gap between robust application development and cutting-edge Artificial Intelligence.
 
@@ -45,21 +45,9 @@ I love working with a diverse set of technologies to solve real-world problems.
 
 <br/>
 
-<a href="https://github.com/salmanekoraichi">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salmanekoraichi&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
-</a>
-
 </div>
 
----
 
-## 🏆 Trophies
-
-<div align="center"> 
-  <img src="https://github-profile-trophy.vercel.app/?username=salmanekoraichi&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="Salmane's Trophies" /> 
-</div>
-
----
 
 ### ✍️ Random Dev Quote
 <div align="center">
