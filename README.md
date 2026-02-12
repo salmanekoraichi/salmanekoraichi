@@ -36,9 +36,7 @@ I love working with a diverse set of technologies to solve real-world problems.
 
 <div align="center">
 
-<a href="https://github.com/salmanekoraichi">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=salmanekoraichi&theme=dark&hide_border=false&include_all_commits=true&count_private=true&show_icons=true" alt="Salmane's GitHub Stats" />
-</a>
+
 <a href="https://github.com/salmanekoraichi">
   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=salmanekoraichi&theme=dark&hide_border=false" alt="Salmane's Streak" />
 </a>
